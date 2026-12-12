@@ -1,0 +1,20 @@
+# Secrets et données de santé : jamais dans Git
+.env
+.env.*
+!.env.example
+vocal/sessions/
+vocal/appel/sauvegarde_twilio.json
+
+# Généré ou téléchargé
+node_modules/
+dist/
+.venv/
+__pycache__/
+vocal/models/*.onnx
+vocal/cache/
+vocal/bench/out/
+vocal/bench/cache/
+vocal/outils/cloudflared
+vocal/telephone/voix_android
+*.log
+.DS_Store
