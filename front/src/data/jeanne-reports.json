@@ -1,0 +1,424 @@
+{
+  "calls": [
+    {
+      "id": "c1",
+      "date": "2026-10-13T10:00:00",
+      "durationMin": 7,
+      "levels": {
+        "mobilite": 0,
+        "cognition": 0,
+        "audition": 0,
+        "vision": 0,
+        "humeur": 0,
+        "nutrition": 0
+      },
+      "ai": {
+        "summary": "Appel serein. Jeanne se déplace sans difficulté, retient les trois mots et ne signale aucun souci de vue, d’audition, d’appétit ou de moral.",
+        "points": [
+          "Mémoire : 3 mots sur 3 retenus",
+          "Mobilité : se lève de sa chaise sans s’aider des bras",
+          "Aucun point d’attention"
+        ]
+      },
+      "transcript": [
+        {
+          "who": "agent",
+          "text": "Bonjour Madame Martin, c’est l’assistante de Solvena pour notre appel de suivi. Vous avez quelques minutes ?"
+        },
+        {
+          "who": "patient",
+          "text": "Bonjour ! Oui, bien sûr, je viens de finir mon café."
+        },
+        {
+          "who": "agent",
+          "text": "Parfait. Je vais vous dire trois mots, essayez de les retenir : pomme, clé, ballon."
+        },
+        {
+          "who": "patient",
+          "text": "Pomme, clé, ballon. C’est noté."
+        },
+        {
+          "who": "agent",
+          "text": "Est-ce que vous pouvez vous lever de votre chaise sans vous aider des bras, cinq fois de suite ?"
+        },
+        {
+          "who": "patient",
+          "text": "Voilà… cinq. Sans problème."
+        },
+        {
+          "who": "agent",
+          "text": "Très bien. Comment va votre vue ? Et votre audition ?"
+        },
+        {
+          "who": "patient",
+          "text": "Avec mes lunettes je lis le journal. Et j’entends bien."
+        },
+        {
+          "who": "agent",
+          "text": "Avez-vous bon appétit en ce moment ?"
+        },
+        {
+          "who": "patient",
+          "text": "Oui, je mange bien, ma fille m’apporte des courses."
+        },
+        {
+          "who": "agent",
+          "text": "Et le moral ?"
+        },
+        {
+          "who": "patient",
+          "text": "Ça va, j’ai mon club de lecture le jeudi."
+        },
+        {
+          "who": "agent",
+          "text": "Pour finir, quels étaient les trois mots ?"
+        },
+        {
+          "who": "patient",
+          "text": "Pomme, clé… ballon !"
+        },
+        {
+          "who": "agent",
+          "text": "Parfait, merci Madame Martin. On se rappelle dans deux semaines."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "date": "2026-10-27T10:00:00",
+      "durationMin": 6,
+      "levels": {
+        "mobilite": 0,
+        "cognition": 0,
+        "audition": 0,
+        "vision": 0,
+        "humeur": 0,
+        "nutrition": 0
+      },
+      "ai": {
+        "summary": "Appel sans changement notable. Jeanne mentionne une légère fatigue après une mauvaise nuit, sans autre plainte.",
+        "points": [
+          "Mémoire : 3 mots sur 3",
+          "Fatigue ponctuelle liée au sommeil",
+          "Aucun point d’attention"
+        ]
+      },
+      "transcript": [
+        {
+          "who": "agent",
+          "text": "Bonjour Madame Martin, comment allez-vous aujourd’hui ?"
+        },
+        {
+          "who": "patient",
+          "text": "Un peu fatiguée, j’ai mal dormi, mais ça va."
+        },
+        {
+          "who": "agent",
+          "text": "Je vais vous dire trois mots : chat, fleur, porte."
+        },
+        {
+          "who": "patient",
+          "text": "Chat, fleur, porte."
+        },
+        {
+          "who": "agent",
+          "text": "Pouvez-vous vous lever cinq fois de votre chaise sans les bras ?"
+        },
+        {
+          "who": "patient",
+          "text": "Oui… c’est fait."
+        },
+        {
+          "who": "agent",
+          "text": "Avez-vous remarqué un changement pour la vue ou l’audition ?"
+        },
+        {
+          "who": "patient",
+          "text": "Non, rien de spécial."
+        },
+        {
+          "who": "agent",
+          "text": "Et l’appétit, le moral ?"
+        },
+        {
+          "who": "patient",
+          "text": "Ça va, je mange normalement."
+        },
+        {
+          "who": "agent",
+          "text": "Les trois mots, vous vous en souvenez ?"
+        },
+        {
+          "who": "patient",
+          "text": "Chat, fleur et porte."
+        },
+        {
+          "who": "agent",
+          "text": "Très bien. Reposez-vous, à dans deux semaines."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "date": "2026-11-10T10:00:00",
+      "durationMin": 8,
+      "levels": {
+        "mobilite": 1,
+        "cognition": 1,
+        "audition": 1,
+        "vision": 0,
+        "humeur": 0,
+        "nutrition": 0
+      },
+      "ai": {
+        "summary": "Premiers signes à surveiller sur trois domaines. Jeanne a eu besoin des bras pour se lever, ne retrouve que deux mots sur trois et fait répéter plusieurs questions.",
+        "points": [
+          "Mémoire : 2 mots sur 3 (« voiture » oublié)",
+          "Mobilité : utilise les bras pour se lever",
+          "Audition : a demandé de répéter 3 fois",
+          "Humeur, vision, nutrition : stables"
+        ]
+      },
+      "transcript": [
+        {
+          "who": "agent",
+          "text": "Bonjour Madame Martin, c’est l’heure de notre appel de suivi."
+        },
+        {
+          "who": "patient",
+          "text": "Pardon ? Vous pouvez parler un peu plus fort ?"
+        },
+        {
+          "who": "agent",
+          "text": "Bien sûr. Bonjour Madame Martin, c’est notre appel de suivi."
+        },
+        {
+          "who": "patient",
+          "text": "Ah oui, bonjour !"
+        },
+        {
+          "who": "agent",
+          "text": "Trois mots à retenir : livre, voiture, soleil."
+        },
+        {
+          "who": "patient",
+          "text": "Livre… voiture… soleil."
+        },
+        {
+          "who": "agent",
+          "text": "Pouvez-vous vous lever cinq fois de votre chaise sans les bras ?"
+        },
+        {
+          "who": "patient",
+          "text": "Sans les bras… non, j’ai besoin de m’appuyer un peu, mes genoux me font mal."
+        },
+        {
+          "who": "agent",
+          "text": "D’accord, merci de me le dire. Comment est votre appétit ?"
+        },
+        {
+          "who": "patient",
+          "text": "Comment ?"
+        },
+        {
+          "who": "agent",
+          "text": "Votre appétit, vous mangez bien ?"
+        },
+        {
+          "who": "patient",
+          "text": "Ah, oui oui, ça va."
+        },
+        {
+          "who": "agent",
+          "text": "Et le moral ?"
+        },
+        {
+          "who": "patient",
+          "text": "Ça va."
+        },
+        {
+          "who": "agent",
+          "text": "Quels étaient les trois mots ?"
+        },
+        {
+          "who": "patient",
+          "text": "Livre… soleil… et le troisième, je ne sais plus."
+        },
+        {
+          "who": "agent",
+          "text": "Ce n’est pas grave. Merci Madame Martin, à dans deux semaines."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "date": "2026-11-24T10:00:00",
+      "durationMin": 9,
+      "levels": {
+        "mobilite": 1,
+        "cognition": 1,
+        "audition": 1,
+        "vision": 0,
+        "humeur": 0,
+        "nutrition": 0
+      },
+      "ai": {
+        "summary": "Jeanne rapporte une chute à domicile il y a une semaine, sans blessure. Les difficultés de mémoire et d’audition persistent au même niveau.",
+        "points": [
+          "Chute le 17 novembre environ, sans blessure",
+          "Mémoire : 2 mots sur 3",
+          "Audition : télévision mise plus fort selon elle",
+          "À évoquer avec le médecin traitant"
+        ]
+      },
+      "transcript": [
+        {
+          "who": "agent",
+          "text": "Bonjour Madame Martin, comment s’est passée votre semaine ?"
+        },
+        {
+          "who": "patient",
+          "text": "Je suis tombée dans la cuisine la semaine dernière. Rien de cassé, mais j’ai eu peur."
+        },
+        {
+          "who": "agent",
+          "text": "Je suis désolée. Est-ce que quelqu’un était là pour vous aider ?"
+        },
+        {
+          "who": "patient",
+          "text": "J’ai réussi à me relever toute seule, ça a pris du temps."
+        },
+        {
+          "who": "agent",
+          "text": "Merci de me le dire, je le note. Trois mots à retenir : arbre, montre, chaise."
+        },
+        {
+          "who": "patient",
+          "text": "Arbre, montre, chaise."
+        },
+        {
+          "who": "agent",
+          "text": "Pouvez-vous essayer de vous lever de votre chaise ?"
+        },
+        {
+          "who": "patient",
+          "text": "Avec les bras, oui. Doucement."
+        },
+        {
+          "who": "agent",
+          "text": "Vous entendez bien la télévision ?"
+        },
+        {
+          "who": "patient",
+          "text": "Je la mets plus fort qu’avant, ma fille me le dit."
+        },
+        {
+          "who": "agent",
+          "text": "Et les trois mots ?"
+        },
+        {
+          "who": "patient",
+          "text": "Arbre… chaise… je ne me souviens plus du dernier."
+        },
+        {
+          "who": "agent",
+          "text": "Merci Madame Martin. Prenez soin de vous."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "date": "2026-12-08T10:00:00",
+      "durationMin": 6,
+      "levels": {
+        "mobilite": 2,
+        "cognition": 1,
+        "audition": 1,
+        "vision": 0,
+        "humeur": 0,
+        "nutrition": 0
+      },
+      "ai": {
+        "summary": "Dégradation de la mobilité : Jeanne n’arrive plus à se lever de sa chaise sans aide et limite ses sorties. Mémoire et audition restent à surveiller.",
+        "points": [
+          "Mobilité : ne parvient pas à se lever sans appui, sorties réduites",
+          "Mémoire : 2 mots sur 3",
+          "Audition : fait répéter",
+          "Recommandation : prévenir la famille et le médecin traitant"
+        ]
+      },
+      "transcript": [
+        {
+          "who": "agent",
+          "text": "Bonjour Madame Martin, c’est notre appel de suivi. Comment allez-vous ?"
+        },
+        {
+          "who": "patient",
+          "text": "Bof. J’ai du mal à me lever en ce moment."
+        },
+        {
+          "who": "agent",
+          "text": "Pouvez-vous me raconter ?"
+        },
+        {
+          "who": "patient",
+          "text": "Depuis ma chute, j’ai peur. Je ne sors plus faire mes courses, j’ai mal aux jambes."
+        },
+        {
+          "who": "agent",
+          "text": "Je comprends. Pouvez-vous essayer de vous lever de votre chaise, avec les bras si besoin ?"
+        },
+        {
+          "who": "patient",
+          "text": "J’essaie… non, il faudrait que je me tienne à la table."
+        },
+        {
+          "who": "agent",
+          "text": "D’accord, ne forcez pas. Trois mots à retenir : jardin, stylo, nuage."
+        },
+        {
+          "who": "patient",
+          "text": "Pardon, vous pouvez répéter ?"
+        },
+        {
+          "who": "agent",
+          "text": "Jardin, stylo, nuage."
+        },
+        {
+          "who": "patient",
+          "text": "Jardin, stylo, nuage."
+        },
+        {
+          "who": "agent",
+          "text": "Et le moral, l’appétit ?"
+        },
+        {
+          "who": "patient",
+          "text": "Je mange, ça va. Le moral, ça va quand ma fille passe."
+        },
+        {
+          "who": "agent",
+          "text": "Les trois mots ?"
+        },
+        {
+          "who": "patient",
+          "text": "Jardin… nuage. L’autre m’échappe."
+        },
+        {
+          "who": "agent",
+          "text": "Merci Madame Martin. Je vais prévenir votre fille pour qu’elle passe vous voir."
+        }
+      ]
+    }
+  ],
+  "global": {
+    "updatedAt": "2026-12-08",
+    "summary": "Sur les deux derniers mois, Jeanne est passée d’un état stable à une baisse progressive de la mobilité, avec une chute à la mi-novembre suivie d’une peur de tomber qui réduit ses sorties. En parallèle, de légères difficultés de mémoire (2 mots sur 3 retenus depuis trois appels) et d’audition sont apparues. Le moral, l’appétit et la vision restent bons.",
+    "points": [
+      "Mobilité : priorité. Évaluation par le médecin traitant et, si besoin, kinésithérapie et aménagement du domicile",
+      "Mémoire : à suivre, sans aggravation entre les trois derniers appels",
+      "Audition : un bilan auditif pourrait être proposé",
+      "Points forts : bon moral, bon appétit, entourage présent"
+    ]
+  }
+}

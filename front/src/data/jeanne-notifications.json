@@ -1,0 +1,101 @@
+[
+  {
+    "id": "n12",
+    "date": "2026-12-08T10:09:00",
+    "kind": "alerte",
+    "level": 2,
+    "title": "Mobilité : Urgent",
+    "text": "Jeanne n’arrive plus à se lever de sa chaise sans appui et sort moins. Pensez à prévenir son médecin traitant.",
+    "read": false
+  },
+  {
+    "id": "n11",
+    "date": "2026-12-08T10:08:00",
+    "kind": "rapport",
+    "title": "Nouveau rapport d’appel",
+    "text": "Le rapport de l’IA sur l’appel du 8 décembre est disponible.",
+    "read": false
+  },
+  {
+    "id": "n10",
+    "date": "2026-12-08T10:06:00",
+    "kind": "appel",
+    "title": "Appel de suivi terminé",
+    "text": "Appel de 6 minutes avec Jeanne.",
+    "read": false
+  },
+  {
+    "id": "n9",
+    "date": "2026-12-07T18:00:00",
+    "kind": "rappel",
+    "title": "Appel prévu demain",
+    "text": "Prochain appel de suivi mardi 8 décembre à 10 h.",
+    "read": true
+  },
+  {
+    "id": "n8",
+    "date": "2026-11-24T10:11:00",
+    "kind": "alerte",
+    "level": 1,
+    "title": "Chute signalée",
+    "text": "Jeanne dit être tombée dans sa cuisine vers le 17 novembre, sans blessure.",
+    "read": true
+  },
+  {
+    "id": "n7",
+    "date": "2026-11-24T10:10:00",
+    "kind": "rapport",
+    "title": "Nouveau rapport d’appel",
+    "text": "Le rapport de l’IA sur l’appel du 24 novembre est disponible.",
+    "read": true
+  },
+  {
+    "id": "n6",
+    "date": "2026-11-24T10:09:00",
+    "kind": "appel",
+    "title": "Appel de suivi terminé",
+    "text": "Appel de 9 minutes avec Jeanne.",
+    "read": true
+  },
+  {
+    "id": "n5",
+    "date": "2026-11-10T10:10:00",
+    "kind": "alerte",
+    "level": 1,
+    "title": "3 domaines à surveiller",
+    "text": "Mobilité, mémoire et audition passent à « À surveiller ».",
+    "read": true
+  },
+  {
+    "id": "n4",
+    "date": "2026-11-10T10:09:00",
+    "kind": "rapport",
+    "title": "Nouveau rapport d’appel",
+    "text": "Le rapport de l’IA sur l’appel du 10 novembre est disponible.",
+    "read": true
+  },
+  {
+    "id": "n3",
+    "date": "2026-10-27T10:07:00",
+    "kind": "rapport",
+    "title": "Nouveau rapport d’appel",
+    "text": "Appel du 27 octobre : aucun point d’attention.",
+    "read": true
+  },
+  {
+    "id": "n2",
+    "date": "2026-10-13T10:08:00",
+    "kind": "rapport",
+    "title": "Premier rapport disponible",
+    "text": "Le premier appel s’est bien passé : tous les domaines sont stables.",
+    "read": true
+  },
+  {
+    "id": "n1",
+    "date": "2026-10-12T09:00:00",
+    "kind": "rappel",
+    "title": "Suivi activé",
+    "text": "Les appels de suivi de Jeanne commencent demain, un mardi sur deux à 10 h.",
+    "read": true
+  }
+]

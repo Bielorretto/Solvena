@@ -1,0 +1,69 @@
+{
+  "person": {
+    "firstName": "Jeanne",
+    "lastName": "Martin",
+    "birthDate": "1944-03-17",
+    "address": "12 rue des Tilleuls, 69003 Lyon",
+    "phone": "04 78 00 00 00"
+  },
+  "medical": {
+    "doctor": {
+      "name": "Dr Claire Bernard",
+      "phone": "04 78 00 00 01"
+    },
+    "conditions": [
+      "Hypertension artérielle",
+      "Arthrose du genou",
+      "Diabète de type 2"
+    ],
+    "allergies": [
+      "Pénicilline"
+    ],
+    "notes": "Porte des lunettes. Vit seule, aide ménagère deux fois par semaine."
+  },
+  "treatments": [
+    {
+      "name": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1 le matin",
+      "reason": "Tension"
+    },
+    {
+      "name": "Metformine",
+      "dose": "500 mg",
+      "schedule": "Matin et soir, au repas",
+      "reason": "Diabète"
+    },
+    {
+      "name": "Paracétamol",
+      "dose": "1 g",
+      "schedule": "Si douleur, 3 par jour max.",
+      "reason": "Douleurs du genou"
+    }
+  ],
+  "relatives": [
+    {
+      "name": "Sophie Martin",
+      "relation": "Fille",
+      "status": "principal",
+      "phone": "06 00 00 00 01",
+      "email": "sophie.martin@example.com",
+      "alerts": true
+    },
+    {
+      "name": "Paul Martin",
+      "relation": "Fils",
+      "status": "urgence",
+      "phone": "06 00 00 00 02",
+      "email": "paul.martin@example.com",
+      "alerts": true
+    },
+    {
+      "name": "Lucie Durand",
+      "relation": "Voisine",
+      "status": "proche",
+      "phone": "06 00 00 00 03",
+      "alerts": false
+    }
+  ]
+}
