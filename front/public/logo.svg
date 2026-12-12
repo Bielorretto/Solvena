@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72">
+  <defs>
+    <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DB4FF"/><stop offset="1" stop-color="#3D63E6"/></linearGradient>
+    <linearGradient id="ts" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9DF2D2"/><stop offset="1" stop-color="#43C9EE"/></linearGradient>
+    <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4FD8F5" stop-opacity=".25"/><stop offset=".5" stop-color="#4FD8F5"/><stop offset="1" stop-color="#4FD8F5" stop-opacity=".25"/></linearGradient>
+    <clipPath id="tc"><ellipse rx="11.6" ry="15.2"/></clipPath>
+  </defs>
+  <!-- swim ripples -->
+  <g fill="none" stroke="url(#tr)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M -14 -30 A 32 32 0 0 1 12 -31"/>
+    <path d="M 31 -6 A 32 32 0 0 1 27 14"/>
+    <path d="M -10 31 A 32 32 0 0 1 -28 18"/>
+  </g>
+  <g transform="rotate(-35) scale(1.1)">
+    <g fill="url(#tb)">
+      <ellipse cy="-23.5" rx="5.6" ry="6.6"/>
+      <path d="M -10 -10.5 C -17 -16, -27 -16.5, -31.5 -10.5 C -30.5 -6.5, -26 -5, -21.5 -5.5 C -17 -6, -13.5 -4.5, -10.5 -2.5 Z"/>
+      <path d="M 10 -10.5 C 17 -16, 27 -16.5, 31.5 -10.5 C 30.5 -6.5, 26 -5, 21.5 -5.5 C 17 -6, 13.5 -4.5, 10.5 -2.5 Z"/>
+      <path d="M -8 10.5 C -13 11.5, -16.5 15, -16.5 19.5 C -12.5 19.5, -9 17.5, -6 14.5 Z"/>
+      <path d="M 8 10.5 C 13 11.5, 16.5 15, 16.5 19.5 C 12.5 19.5, 9 17.5, 6 14.5 Z"/>
+      <path d="M -2 16.5 L 0 22.5 L 2 16.5 Z"/>
+    </g>
+    <ellipse rx="14.4" ry="18.2" fill="url(#tb)" stroke="#132650" stroke-width="1.8"/>
+    <ellipse rx="11.6" ry="15.2" fill="url(#ts)"/>
+    <g clip-path="url(#tc)" fill="none" stroke="#162B5E" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M 0 -6.5 L 5.6 -3.2 L 5.6 3.2 L 0 6.5 L -5.6 3.2 L -5.6 -3.2 Z"/>
+      <path d="M 0 -6.5 V -16 M 5.6 -3.2 L 12 -8 M 5.6 3.2 L 12 8.5 M 0 6.5 V 16 M -5.6 3.2 L -12 8.5 M -5.6 -3.2 L -12 -8"/>
+    </g>
+  </g>
+</svg>
